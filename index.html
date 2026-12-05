@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atelier des parchemins &mdash; Accueil</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<style>
+:root{
+  --bois:#3a1f0d; --bois2:#5a2f15; --or:#d4af37; --or2:#f0d27a;
+  --noir:#0e0a06; --creme:#f4ead5; --parch:#e8d9b0;
+  --bg: var(--creme); --fg: var(--noir); --panel: rgba(255,255,255,0.7); --shadow: 0 8px 24px rgba(58,31,13,0.3);
+  --font: 'Cinzel','Times New Roman',serif;
+}
+html[data-theme="dark"]{ --bg: var(--noir); --fg: var(--creme); --panel: rgba(58,31,13,0.6); --shadow: 0 10px 30px rgba(0,0,0,0.7); }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:var(--font);transition:background .5s,color .5s;overflow-x:hidden}
+body{
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(212,175,55,0.22), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(58,31,13,0.28), transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(240,210,122,0.08), transparent 70%),
+    repeating-linear-gradient(45deg, transparent 0 16px, rgba(212,175,55,0.05) 16px 17px);
+}
+.social-menu{display:flex;justify-content:center;padding:8px;background:linear-gradient(90deg,var(--bois),var(--bois2),var(--bois));border-bottom:1px solid var(--or)}
+.social-menu ul{list-style:none;display:flex;gap:20px;margin:0;padding:0;flex-wrap:wrap;justify-content:center}
+.social-menu a{color:var(--or2);text-decoration:none;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;transition:color .2s,text-shadow .2s}
+.social-menu a:hover{color:#fff;text-shadow:0 0 8px var(--or)}
+header{display:block;background:linear-gradient(180deg,rgba(58,31,13,0.92),rgba(58,31,13,0.45));border-bottom:1px solid var(--or)}
+.toolbar-bar{display:flex;justify-content:center;align-items:center;padding:12px 8px;background:linear-gradient(180deg,rgba(58,31,13,0.55),rgba(58,31,13,0.85));border-bottom:2px solid var(--or);position:sticky;top:0;z-index:100}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;width:100%;max-width:1200px;margin:0 auto}
+.tool-btn{background:linear-gradient(180deg,var(--or2),var(--or));color:var(--noir);border:1px solid var(--bois);border-radius:6px;padding:8px 14px;cursor:pointer;font-family:var(--font);font-weight:bold;box-shadow:var(--shadow);transition:transform .2s,filter .2s;white-space:nowrap}
+.tool-btn:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.tool-btn.music{
+  background:linear-gradient(90deg,#c0392b 0%,#e67e22 18%,#d4af37 36%,#27ae60 54%,#2980b9 72%,#8e44ad 90%,#c0392b 100%);
+  background-size:300% 100%;animation:rainbow 5s linear infinite;
+  color:#fff;text-shadow:1px 1px 3px #000;border-radius:4px;padding:10px 24px;font-size:15px;letter-spacing:2.5px;border:2px solid #000
+}
+@keyframes rainbow{0%{background-position:0%}100%{background-position:300%}}
+
+.hero{text-align:center;padding:46px 16px 30px;position:relative;animation:fadeDown 1s ease both}
+.hero h1{margin:0;font-size:46px;letter-spacing:6px;color:var(--or);text-shadow:2px 2px 4px #000,0 0 12px rgba(212,175,55,0.6);font-weight:900}
+.hero .sub{margin:10px auto 0;max-width:780px;font-style:italic;font-size:18px;color:var(--fg);opacity:.9}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+
+.intro{margin:24px auto;max-width:1000px;padding:22px 28px;background:var(--panel);border:1px solid var(--or);border-radius:12px;box-shadow:var(--shadow);backdrop-filter:blur(4px);position:relative}
+.intro::before{content:"&sect;";position:absolute;top:-18px;left:30px;background:var(--bois);color:var(--or);padding:4px 12px;border:1px solid var(--or);border-radius:6px;font-size:18px}
+.intro h2{color:var(--or);margin-top:0;letter-spacing:2px}
+.intro p{line-height:1.7}
+
+.shapes{display:flex;flex-wrap:wrap;justify-content:center;gap:34px;padding:40px 18px;max-width:1300px;margin:0 auto}
+.shape{
+  position:relative;cursor:pointer;text-decoration:none;color:var(--noir);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  font-weight:bold;letter-spacing:1.5px;font-size:14px;
+  background:linear-gradient(135deg,var(--or2),var(--or),var(--bois2));
+  border:2px solid var(--bois);box-shadow:var(--shadow);
+  transition:transform .35s ease, box-shadow .35s ease, filter .35s;
+  animation:popIn .8s ease both;
+  padding:10px;
+}
+.shape:hover{transform:scale(1.08) rotate(-1.5deg);box-shadow:0 14px 38px rgba(212,175,55,0.55);filter:brightness(1.1)}
+.shape span{display:block;line-height:1.3;text-shadow:1px 1px 2px rgba(255,255,255,0.4)}
+.shape small{display:block;font-weight:normal;font-size:11px;font-style:italic;margin-top:4px;opacity:.85}
+
+.shape.round{width:220px;height:220px;border-radius:50%}
+.shape.square{width:200px;height:200px}
+.shape.rect{width:280px;height:160px;border-radius:10px}
+.shape.diamond{width:200px;height:200px;transform:rotate(45deg)}
+.shape.diamond > div{transform:rotate(-45deg)}
+.shape.diamond:hover{transform:rotate(45deg) scale(1.08)}
+.shape.trap{width:260px;height:170px;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%);border-radius:0}
+.shape.hex{width:230px;height:200px;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);border-radius:0}
+.shape.oct{width:220px;height:220px;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);border-radius:0}
+
+@keyframes popIn{from{opacity:0;transform:scale(0.6)}to{opacity:1;transform:scale(1)}}
+.shape.diamond{animation:popInDiamond .8s ease both}
+@keyframes popInDiamond{from{opacity:0;transform:rotate(45deg) scale(0.6)}to{opacity:1;transform:rotate(45deg) scale(1)}}
+
+.charte{margin:24px auto;max-width:1000px;padding:18px 24px;background:var(--panel);border:1px dashed var(--or);border-radius:10px;text-align:center;font-size:13px;color:var(--fg)}
+.charte .palette{display:flex;justify-content:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.swatch{width:60px;height:40px;border-radius:6px;border:1px solid var(--noir);box-shadow:0 2px 6px rgba(0,0,0,0.3);position:relative}
+.swatch::after{content:attr(data-name);position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--fg);white-space:nowrap}
+
+footer{padding:24px;text-align:center;color:var(--or2);font-size:12px;border-top:2px solid var(--or);margin-top:40px;background:linear-gradient(180deg,rgba(58,31,13,0.3),rgba(58,31,13,0.7))}
+footer .balance{font-size:22px;color:var(--or)}
+</style>
+</head>
+<body data-music-href="musique/lecteur.html">
+<nav class="social-menu">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+  </ul>
+</nav>
+<header></header>
+<div class="toolbar-bar">
+  <div class="toolbar">
+    <button class="tool-btn music" onclick="openMusicPlayer()">&#9836; Musique</button>
+    <button class="tool-btn" onclick="cycleFont()">Police</button>
+    <button class="tool-btn" id="homeBtn">Accueil</button>
+    <button class="tool-btn" onclick="toggleTheme()">Mode clair/sombre</button>
+  </div>
+</div>
+
+<section class="hero">
+  <h1>Atelier des parchemins</h1>
+  <div class="sub">Bois sombre, or, noir, cr&egrave;me &mdash; 60 textures vintages 6000&times;4000 et 7 pi&egrave;ces musicales pour la forge.</div>
+</section>
+
+<section class="intro">
+  <h2>Bienvenue</h2>
+  <p>Cet espace rassemble des <b>textures de papiers anciens</b> en haute r&eacute;solution (6000&times;4000&nbsp;px) et une <b>bande-son d'atelier</b> de sept pistes. Tout fonctionne <b>hors-ligne</b>, sans d&eacute;pendance Internet : ouvrez ce dossier dans un navigateur et naviguez librement.</p>
+  <p>Choisissez votre porte d'entr&eacute;e ci-dessous. Le bouton multicolore <b>Musique</b> de la barre du haut ouvre un <b>lecteur dans une fen&ecirc;tre s&eacute;par&eacute;e</b> : la musique continue m&ecirc;me lorsque vous changez de page.</p>
+</section>
+
+<section class="shapes" aria-label="Acc&egrave;s aux sections">
+  <a class="shape round" href="image/index.html"><span>Galerie<br>Page 1<small>Images 1 &agrave; 20</small></span></a>
+  <a class="shape rect" href="image/page2.html"><span>Galerie<br>Page 2<small>Images 21 &agrave; 40</small></span></a>
+  <a class="shape square" href="image/page3.html"><span>Galerie<br>Page 3<small>Images 41 &agrave; 60</small></span></a>
+  <a class="shape diamond" href="musique/index.html"><div><span>Musique<small>7 pistes</small></span></div></a>
+  <a class="shape trap" href="musique/lecteur.html" onclick="openMusicPlayer();return false;"><span>Lecteur<br>ind&eacute;pendant<small>Fen&ecirc;tre s&eacute;par&eacute;e</small></span></a>
+  <a class="shape hex" href="image/index.html"><span>Toutes<br>les textures<small>60 fichiers</small></span></a>
+  <a class="shape oct" href="#charte"><span>Charte<br>graphique<small>Couleurs &amp; motifs</small></span></a>
+</section>
+
+<section class="charte" id="charte">
+  <h2 style="color:var(--or);letter-spacing:2px">Charte graphique</h2>
+  <p>Bois sombre &middot; Or &middot; Noir &middot; Cr&egrave;me. Motifs : balances, marteaux, colonnes, parchemins.</p>
+  <div class="palette">
+    <div class="swatch" style="background:#3a1f0d" data-name="Bois sombre"></div>
+    <div class="swatch" style="background:#d4af37" data-name="Or"></div>
+    <div class="swatch" style="background:#0e0a06" data-name="Noir"></div>
+    <div class="swatch" style="background:#f4ead5" data-name="Cr&egrave;me"></div>
+  </div>
+  <div style="height:30px"></div>
+</section>
+
+<footer>
+  <div class="balance">&#9878; &nbsp; &#9874; &nbsp; &#10070; &nbsp; &#128221; &nbsp; &#9878;</div>
+  &#10070; Site statique local &mdash; Texturas 6000&times;4000 + bande-son &mdash; Tout hors-ligne &#10070;
+</footer>
+
+<script>
+const FONTS=["'Cinzel','Times New Roman',serif","'Cormorant Garamond','Georgia',serif","'IM Fell English','Times New Roman',serif","'UnifrakturCook','Palatino',serif","'Dancing Script','Comic Sans MS',cursive"];
+const FONT_NAMES=["Cinzel (calligraphique)","Cormorant","IM Fell English","UnifrakturCook","Dancing Script"];
+function applyFont(i){document.documentElement.style.setProperty('--font',FONTS[i]);try{localStorage.setItem('siteFontIdx',i)}catch(e){}}
+function cycleFont(){
+  let i=parseInt(localStorage.getItem('siteFontIdx')||'0',10);
+  i=(i+1)%FONTS.length;applyFont(i);
+  const m=document.createElement('div');m.textContent='Police: '+FONT_NAMES[i];
+  m.style.cssText='position:fixed;bottom:20px;right:20px;background:#3a1f0d;color:#f0d27a;padding:8px 14px;border:1px solid #d4af37;border-radius:6px;z-index:9999;box-shadow:0 6px 18px rgba(0,0,0,0.6)';
+  document.body.appendChild(m);setTimeout(()=>m.remove(),1500);
+}
+function toggleTheme(){
+  const h=document.documentElement;
+  const c=h.getAttribute('data-theme')||'light';
+  const n=c==='light'?'dark':'light';
+  h.setAttribute('data-theme',n);
+  try{localStorage.setItem('siteTheme',n)}catch(e){}
+}
+function openMusicPlayer(){
+  window.open(document.body.dataset.musicHref||'musique/lecteur.html','lecteurMusique','width=480,height=620,resizable=yes,scrollbars=yes');
+}
+document.getElementById('homeBtn').addEventListener('click',()=>{location.href='index.html'});
+(function(){
+  try{
+    const t=localStorage.getItem('siteTheme');if(t)document.documentElement.setAttribute('data-theme',t);
+    const f=localStorage.getItem('siteFontIdx');if(f!==null)applyFont(parseInt(f,10));else applyFont(0);
+  }catch(e){applyFont(0)}
+})();
+</script>
+</body>
+</html>
